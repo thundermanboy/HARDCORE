@@ -1,0 +1,18 @@
+# HardcoreLives configuration
+max-lives: 8
+life-regeneration-hours: 24
+hub-world: HardcoreHub
+hub-paste-x: 0
+hub-paste-y: 0
+hub-paste-z: 0
+# Default landing point inside SakuraSpawn. Adjust in-game with /hardcore sethub.
+hub-spawn:
+  x: 139.5
+  y: 75.0
+  z: 148.5
+  yaw: 0.0
+  pitch: 0.0
+survival-world: world
+# If no survival-spawn is configured, the survival world's normal spawn is used.
+survival-spawn: {}
+paste-blocks-per-tick: 4000

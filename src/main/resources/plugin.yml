@@ -1,0 +1,15 @@
+name: HardcoreLives
+version: 1.0.0
+main: com.sovereign.hardcorelives.HardcoreLivesPlugin
+api-version: '1.21'
+author: Sovereign SMP
+description: Eight-life hardcore survival with daily regeneration, life stealing, and a protected SakuraSpawn waiting hub.
+commands:
+  hardcore:
+    description: HardcoreLives main command.
+    usage: /hardcore
+    aliases: [lives]
+permissions:
+  hardcore.admin:
+    description: Manage HardcoreLives and access the hub for building.
+    default: op
